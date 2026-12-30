@@ -1,0 +1,41 @@
+tier,code,account,invoice,reference,amount,detail
+Claim,CHEAPER_SERVICE,Marketplace,DEMO-1001,DEMO000016,0.41,Northline Ground used; Parcelway Ground was 11.31
+Claim,BASE_OVER,Web Store,DEMO-1001,DEMO000023,1.25,"billed 11.70, card 10.45"
+Claim,RESIDENTIAL_OVER,Sample Orders,DEMO-1001,DEMO000025,1.50,"billed 1.50, card 0.00"
+Claim,FUEL_OVER,Web Store,DEMO-1001,DEMO000045,0.60,"billed 2.06, 12.00% of correct charges is 1.46"
+Claim,FUEL_OVER,Marketplace,DEMO-1001,DEMO000046,0.60,"billed 1.92, 12.00% of correct charges is 1.32"
+Claim,CUSTOMER_ACCOUNT,Retailer South,DEMO-1001,DEMO000047,13.66,ships on the customer's carrier account; freight disputed in full
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000048,7.39,Northline Ground used; SwiftPost Saver was 4.60
+Claim,CHEAPER_SERVICE,Marketplace,DEMO-1001,DEMO000049,0.21,Parcelway Two-Day used; Northline Two-Day was 17.60
+Claim,CHEAPER_SERVICE,Sample Orders,DEMO-1001,DEMO000075,3.34,SwiftPost Saver used; Parcelway Ground was 15.01
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000080,1.37,Northline Two-Day used; Parcelway Two-Day was 29.57
+Claim,WEIGHT_OVER,Marketplace,DEMO-1001,DEMO000083,1.80,"billed at 18.5 lb, should rate at 12.50 lb"
+Claim,WEIGHT_OVER,Web Store,DEMO-1001,DEMO000091,1.80,"billed at 19.72 lb, should rate at 13.72 lb"
+Claim,FUEL_OVER,Retailer North,DEMO-1001,DEMO000103,0.60,"billed 1.70, 12.00% of correct charges is 1.10"
+Claim,WEIGHT_OVER,Sample Orders,DEMO-1001,DEMO000128,1.80,"billed at 16.8 lb, should rate at 10.80 lb"
+Claim,BASE_OVER,Marketplace,DEMO-1001,DEMO000140,1.25,"billed 14.35, card 13.10"
+Claim,RESIDENTIAL_OVER,Marketplace,DEMO-1001,DEMO000149,1.50,"billed 1.50, card 0.00"
+Claim,CUSTOMER_ACCOUNT,Retailer South,DEMO-1001,DEMO000153,10.64,ships on the customer's carrier account; freight disputed in full
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000159,1.57,Northline Two-Day used; Parcelway Two-Day was 30.52
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000161,0.97,Northline Ground used; SwiftPost Saver was 13.00
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000163,5.92,SwiftPost Saver used; Parcelway Ground was 13.33
+Claim,FUEL_OVER,Web Store,DEMO-1001,DEMO000164,0.60,"billed 1.96, 12.00% of correct charges is 1.36"
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000166,4.50,Northline Ground used; SwiftPost Saver was 4.85
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000168,3.33,SwiftPost Saver used; Parcelway Ground was 14.67
+Claim,CHEAPER_SERVICE,Web Store,DEMO-1001,DEMO000169,1.50,SwiftPost Saver used; Parcelway Ground was 14.00
+Claim,BASE_OVER,Web Store,DEMO-1001,DEMO000171,1.25,"billed 11.95, card 10.70"
+Claim,CUSTOMER_ACCOUNT,Retailer South,DEMO-1001,DEMO000176,9.30,ships on the customer's carrier account; freight disputed in full
+Claim,CHEAPER_SERVICE,Marketplace,DEMO-1001,DEMO000188,6.41,Northline Ground used; SwiftPost Saver was 4.70
+Claim,BASE_OVER,Retailer North,DEMO-1001,DEMO000200,1.25,"billed 9.25, card 8.00"
+Claim,RESIDENTIAL_OVER,Retailer North,DEMO-1001,DEMO000203,1.50,"billed 1.50, card 0.00"
+Claim,WEIGHT_OVER,Web Store,DEMO-1001,DEMO000209,1.80,"billed at 20.3 lb, should rate at 14.30 lb"
+Claim,FUEL_OVER,Web Store,DEMO-1001,DEMO000220,0.60,"billed 1.96, 12.00% of correct charges is 1.36"
+Claim,WEIGHT_OVER,Retailer North,DEMO-1001,DEMO000221,1.80,"billed at 19.72 lb, should rate at 13.72 lb"
+Claim,RESIDENTIAL_OVER,Marketplace,DEMO-1001,DEMO000226,1.50,"billed 1.50, card 0.00"
+Claim,BASE_OVER,Retailer North,DEMO-1001,DEMO000228,1.25,"billed 11.65, card 10.40"
+Claim,BASE_OVER,Retailer North,DEMO-1001,DEMO000230,1.25,"billed 14.35, card 13.10"
+Claim,DUPLICATE_LABEL,Marketplace,DEMO-1001,DEMO000240,14.34,second label for ORDER-00218; first was DEMO000218
+Claim,DUPLICATE_LABEL,Marketplace,DEMO-1001,DEMO000241,11.98,second label for ORDER-00001; first was DEMO000001
+Claim,RATE_OVER,Web Store,DEMO-1001,PACK,15.15,"billed 1.25 a unit, contract 1.10"
+Claim,UNITS_OVER,Marketplace,DEMO-1001,RECEIVING_CARTON,18.00,"billed 171 units, counted 147"
+Claim,INVOICE_OVER_DETAIL,(invoice level),DEMO-1001,Northline,18.40,"invoice says 236.37, shipment detail supports 217.97"

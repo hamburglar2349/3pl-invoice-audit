@@ -1,0 +1,23 @@
+[project]
+name = "threepl-audit"
+version = "0.1.0"
+description = "Audit 3PL freight and warehouse invoices against contracted rate cards, and publish the results by account."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1"]
+
+[project.scripts]
+threepl-audit = "threepl_audit.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/threepl_audit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,54 @@
+# A fictional contract. Every name and rate in this file is invented.
+[report]
+title = "3PL invoice audit"
+note = "Synthetic demo data. All companies, accounts and rates are fictional."
+
+[services."Northline Ground"]
+carrier = "Northline"
+speed = "ground"
+fuel_pct = 0.10
+residential_fee = 2.00
+dim_divisor = 200
+
+[services."Parcelway Ground"]
+carrier = "Parcelway"
+speed = "ground"
+fuel_pct = 0.12
+residential_fee = 1.50
+dim_divisor = 200
+
+[services."SwiftPost Saver"]
+carrier = "SwiftPost"
+speed = "ground"
+
+[services."Northline Two-Day"]
+carrier = "Northline"
+speed = "two-day"
+fuel_pct = 0.15
+residential_fee = 2.00
+dim_divisor = 200
+
+[services."Parcelway Two-Day"]
+carrier = "Parcelway"
+speed = "two-day"
+fuel_pct = 0.12
+residential_fee = 1.50
+dim_divisor = 200
+
+[accounts."Web Store"]
+
+[accounts."Marketplace"]
+
+[accounts."Sample Orders"]
+
+[accounts."Retailer North"]     # its routing guide names the service, so no rate shopping
+rate_shop = false
+
+[accounts."Retailer South"]     # ships on its own carrier account, so any freight billed is an error
+bill_to = "customer"
+
+[warehouse_rates]
+PICK = 0.40
+PACK = 1.10
+PALLET_STORAGE = 15.00
+RECEIVING_CARTON = 0.75
